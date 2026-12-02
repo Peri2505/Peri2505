@@ -1,4 +1,4 @@
-<img src="assets/hero.svg?v=5" width="100%" alt="Aiperi Moldobaeva. Role: software & security engineer. Focus: DevSecOps, cloud, AI agents. Location: Chicago, IL."/>
+<img src="assets/header.svg" width="100%" alt="Aiperi Moldobaeva. Role: software & security engineer. Focus: DevSecOps, cloud, AI agents. Location: Chicago, IL."/>
 
 <p>
   <a href="https://aiperi.us"><img src="https://img.shields.io/badge/Portfolio-aiperi.us-FF5C8A?style=for-the-badge&labelColor=15111F" alt="Portfolio: aiperi.us"/></a>
