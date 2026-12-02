@@ -2,4 +2,4 @@
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,azure,aws,terraform,linux,kali,git&theme=dark" alt="Python, TypeScript, JavaScript, Azure, AWS, Terraform, Linux, Kali Linux, Git"/>
 
-**Now:** M.S. in Cybersecurity at DePaul, studying for Azure AZ-104, building security tools with AI agents.
+**Now:** M.S. in Cybersecurity at DePaul, building security tools with AI agents.
